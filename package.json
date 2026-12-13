@@ -1,0 +1,38 @@
+{
+  "name": "liquid-glass-demo",
+  "private": false,
+  "version": "1.0.0",
+  "description": "A demo of Liquid Glass UI — React components drawn in WebGL2.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/awaiskhan64bit/liquid-glass-demo.git"
+  },
+  "homepage": "https://github.com/awaiskhan64bit/liquid-glass-demo#readme",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@hugeicons/core-free-icons": "^4.5.0",
+    "@hugeicons/react": "^1.1.11",
+    "@ui-sdk/core": "0.1.0-beta.13",
+    "@ui-sdk/react": "0.1.0-beta.13",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "oxlint": "^1.94.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0"
+  }
+}
