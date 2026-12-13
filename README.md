@@ -1,5 +1,7 @@
 # liquid glass demo
 
+**Live demo:** https://liquid-glass-demo-six.vercel.app
+
 A demo of [Liquid Glass UI](https://liquidglass.onemorethink.dev/docs) — React components drawn in WebGL2, where every piece of glass refracts what sits behind it.
 
 ## What is in the demo
@@ -23,7 +25,6 @@ Ten components, over a colourful moving background so the glass has something to
 npm install
 npm run dev
 ```
-
 Build for production:
 
 ```bash
@@ -38,4 +39,4 @@ The glass components in `src/components/liquid-glass/` are copied verbatim from 
 
 ## Licence
 
-MIT — see [LICENSE](LICENSE).
+MIT — see [LICENCE](LICENCE).
